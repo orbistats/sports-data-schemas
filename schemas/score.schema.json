@@ -1,0 +1,56 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/orbistats/sports-data-schemas/schemas/score.schema.json",
+  "title": "Score",
+  "type": "object",
+  "properties": {
+    "currentPeriodName": {
+      "type": "string"
+    },
+    "totalHomeScore": {
+      "type": "number"
+    },
+    "totalAwayScore": {
+      "type": "number"
+    },
+    "seconds": {
+      "type": "number"
+    },
+    "statusDescription": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "periods": {
+      "type": "array",
+      "items": {
+        "$ref": "period.schema.json"
+      }
+    },
+    "totalStatistics": {
+      "type": "array",
+      "items": {
+        "$ref": "statistic.schema.json"
+      }
+    },
+    "playerStatistics": {
+      "type": "array"
+    },
+    "extraData": {
+      "type": "array",
+      "items": {
+        "type": "object"
+      }
+    },
+    "currentIncident": {
+      "type": "object"
+    },
+    "clock": {
+      "type": [
+        "object",
+        "null"
+      ]
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/orbistats/sports-data-schemas/schemas/statistic.schema.json",
+  "title": "Statistic row",
+  "type": "object",
+  "properties": {
+    "name": {
+      "type": "string"
+    },
+    "homeValue": {
+      "type": [
+        "string",
+        "number"
+      ]
+    },
+    "awayValue": {
+      "type": [
+        "string",
+        "number"
+      ]
+    },
+    "statisticLog": {
+      "type": "array"
+    }
+  },
+  "required": [
+    "name"
+  ]
+}

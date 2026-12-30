@@ -1,0 +1,62 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/orbistats/sports-data-schemas/schemas/event.schema.json",
+  "title": "Event",
+  "type": "object",
+  "properties": {
+    "orbistatsId": {
+      "type": "string"
+    },
+    "sport": {
+      "type": "string"
+    },
+    "league": {},
+    "location": {},
+    "season": {},
+    "name": {
+      "type": "string"
+    },
+    "startDate": {
+      "type": "string"
+    },
+    "status": {
+      "type": "string"
+    },
+    "live": {
+      "type": "boolean"
+    },
+    "dataType": {
+      "type": "string"
+    },
+    "homeParticipantName": {
+      "type": "string"
+    },
+    "awayParticipantName": {
+      "type": "string"
+    },
+    "score": {
+      "anyOf": [
+        {
+          "$ref": "score.schema.json"
+        },
+        {
+          "const": ""
+        },
+        {
+          "type": "object",
+          "maxProperties": 0
+        }
+      ]
+    },
+    "markets": {
+      "type": "array",
+      "items": {
+        "$ref": "market.schema.json"
+      }
+    }
+  },
+  "required": [
+    "orbistatsId",
+    "sport"
+  ]
+}

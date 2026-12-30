@@ -1,0 +1,32 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/orbistats/sports-data-schemas/schemas/period.schema.json",
+  "title": "Period",
+  "type": "object",
+  "properties": {
+    "name": {
+      "type": "string"
+    },
+    "homeScore": {
+      "type": "string"
+    },
+    "awayScore": {
+      "type": "string"
+    },
+    "scoreLog": {
+      "type": "array"
+    },
+    "statistics": {
+      "type": "array",
+      "items": {
+        "$ref": "statistic.schema.json"
+      }
+    },
+    "subPeriods": {
+      "type": "array"
+    }
+  },
+  "required": [
+    "name"
+  ]
+}

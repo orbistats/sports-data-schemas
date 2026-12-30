@@ -1,0 +1,37 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/orbistats/sports-data-schemas/schemas/feed-page.schema.json",
+  "title": "Feed page",
+  "type": "object",
+  "properties": {
+    "cursor": {
+      "type": [
+        "integer",
+        "string"
+      ]
+    },
+    "messages": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {},
+          "createdAt": {},
+          "dataProvider": {},
+          "version": {
+            "type": "integer"
+          },
+          "data": {
+            "$ref": "event.schema.json"
+          }
+        },
+        "required": [
+          "data"
+        ]
+      }
+    }
+  },
+  "required": [
+    "messages"
+  ]
+}
